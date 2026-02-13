@@ -1,0 +1,10 @@
+{
+    "erpDashboard": "Bảng điều khiển ERP",
+    "hr": "Nhân sự",
+    "crm": "CRM",
+    "inventory": "Hàng tồn kho",
+    "productBrands": "Thương hiệu sản phẩm",
+    "productCategories": "Danh mục sản phẩm",
+    "serviceManagement": "Quản lý dịch vụ",
+    "componentManagement": "Quản lý linh kiện"
+}

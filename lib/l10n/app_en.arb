@@ -1,0 +1,10 @@
+{
+    "erpDashboard": "ERP Dashboard",
+    "hr": "HR",
+    "crm": "CRM",
+    "inventory": "Inventory",
+    "productBrands": "Product Brands",
+    "productCategories": "Product Categories",
+    "serviceManagement": "Service Management",
+    "componentManagement": "Component Management"
+}
